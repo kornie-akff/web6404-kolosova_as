@@ -36,6 +36,7 @@
               placeholder="Имя или ник"
               required
             />
+            <span class="contact__error" data-error="name"></span>
           </label>
 
           <label class="contact__field">
@@ -48,6 +49,7 @@
               autocomplete="email"
               required
             />
+            <span class="contact__error" data-error="email"></span>
           </label>
 
           <label class="contact__field">
@@ -60,6 +62,7 @@
               autocomplete="off"
               required
             />
+            <span class="contact__error" data-error="telegram"></span>
           </label>
 
           <label class="contact__field">
@@ -71,6 +74,7 @@
               placeholder="Участие в проекте, сотрудничество или просто вопрос..."
               required
             ></textarea>
+            <span class="contact__error" data-error="message"></span>
           </label>
 
           <label class="contact__check">
@@ -84,6 +88,7 @@
               Согласен на обработку персональных данных
             </span>
           </label>
+          <span class="contact__error" data-error="agree"></span>
 
           <button type="submit" class="contact__submit">Отправить</button>
 
