@@ -1,0 +1,36 @@
+{
+  "/achievements": {
+    "get": {
+      "body": [
+        { "id": 1, "year": 2021, "event": "DRAGONFLY BATTLE-ON", "eventLink": "https://t.me/dragonflyfest", "project": "TXT — LOSER=LOVER", "projectLink": "", "award": "1 место в номинации BOYS GROUP" },
+        { "id": 2, "year": 2022, "event": "ROCKERZ PARTY", "eventLink": "https://t.me/rockzfest", "project": "GOT THE BEAT — STEP BACK", "projectLink": "", "award": "1 место в номинации GIRLS GROUP" },
+        { "id": 3, "year": 2022, "event": "BATTLE ON THE RIVER", "eventLink": "", "project": "ITZY — ICY", "projectLink": "https://t.me/citrus_cdt/803", "award": "1 место" },
+        { "id": 4, "year": 2023, "event": "ROCKERZ SUMMER PARTY", "eventLink": "https://t.me/rockzfest", "project": "(G)I-DLE — QUEENCARD", "projectLink": "https://t.me/citrus_cdt/2147", "award": "Приз зрительских симпатий" },
+        { "id": 5, "year": 2023, "event": "DRAGONFLY FEST", "eventLink": "https://t.me/dragonflyfest", "project": "BLOCK B — JACKPOT", "projectLink": "https://t.me/citrus_cdt/2214", "award": "3 место в номинации BOYS GROUP" },
+        { "id": 6, "year": 2023, "event": "DRAGONFLY FEST", "eventLink": "https://t.me/dragonflyfest", "project": "KARD — ICKY", "projectLink": "https://t.me/citrus_cdt/2217", "award": "3 место в номинации SMALL GROUP" },
+        { "id": 7, "year": 2023, "event": "ROCKZ FEST", "eventLink": "https://t.me/rockzfest", "project": "XIKERS — DO OR DIE", "projectLink": "https://t.me/citrus_cdt/2440", "award": "2 место в номинации GROUP" },
+        { "id": 8, "year": 2024, "event": "PREPARTY ROCKZ FEST", "eventLink": "https://t.me/rockzfest", "project": "ONEUS — BAILA CONMIGO", "projectLink": "https://t.me/citrus_cdt/2809", "award": "1 место зрительских симпатий" },
+        { "id": 9, "year": 2024, "event": "DRAGONFLY BATTLE-ON", "eventLink": "https://t.me/dragonflyfest", "project": "SM ARTISTS — HOT&COLD", "projectLink": "https://t.me/dragonflyfest/221", "award": "3 место в номинации DUO" },
+        { "id": 10, "year": 2024, "event": "DRAGONFLY BATTLE-ON", "eventLink": "https://t.me/dragonflyfest", "project": "KISS OF LIFE — NOBODY KNOWS", "projectLink": "https://t.me/dragonflyfest/230", "award": "2 место в номинации GROUP" },
+        { "id": 11, "year": 2024, "event": "MAD FEST", "eventLink": "https://t.me/MADfest10", "project": "YOUNG POSSE — ATE THAT", "projectLink": "https://t.me/citrus_cdt/3102", "award": "1 место в номинации SMALL GROUP" },
+        { "id": 12, "year": 2025, "event": "ROCKZ FEST", "eventLink": "https://t.me/rockzfest", "project": "WAYV — FREQUENCY", "projectLink": "https://t.me/citrus_cdt/3141", "award": "1 место в номинации SMALL GROUP" },
+        { "id": 13, "year": 2025, "event": "K-POP BATTLE STATION", "eventLink": "https://t.me/kbstation", "project": "TXT — TEKILLA", "projectLink": "https://t.me/kbstation/97", "award": "3 место в номинации DUO" },
+        { "id": 14, "year": 2025, "event": "UNIVERSE FEST", "eventLink": "https://t.me/universebattle", "project": "YOUNG POSSE — XXL", "projectLink": "https://t.me/citrus_cdt/3182", "award": "3 место в номинации SMALL GROUP" },
+        { "id": 15, "year": 2025, "event": "ROCKERZ PARTY", "eventLink": "https://t.me/rockerzparty", "project": "GLAM — I LIKE THAT", "projectLink": "https://youtu.be/uN3CRT2882A?si=i4IRZFg2bCcaNPM9", "award": "2 место в номинации GROUP" },
+        { "id": 16, "year": 2025, "event": "ROCKERZ PARTY", "eventLink": "https://t.me/rockerzparty", "project": "UNIQ — EOEO", "projectLink": "https://youtu.be/5qnO01AMC5U", "award": "1 место в номинации GROUP" },
+        { "id": 17, "year": 2025, "event": "KC FEST", "eventLink": "https://t.me/kcfest", "project": "BAMBAM — LAST PARADE", "projectLink": "https://t.me/citrus_cdt/3234", "award": "3 место в номинации BOYS GROUP" },
+        { "id": 18, "year": 2025, "event": "MAD CONTEST", "eventLink": "https://t.me/MADfest10", "project": "J-HOPE — KILLIN' IT GIRL", "projectLink": "https://t.me/citrus_cdt/3286", "award": "2 место в номинации GROUP" },
+        { "id": 19, "year": 2025, "event": "ROCKZ FEST", "eventLink": "https://t.me/rockzfest", "project": "ALLDAY PROJECT — FAMOUS", "projectLink": "https://t.me/citrus_cdt/3361", "award": "ГРАН ПРИ" },
+        { "id": 20, "year": 2026, "event": "DRAGONFLY BATTLE-ON", "eventLink": "https://t.me/dragonflyfest", "project": "JACKSON WANG — CRUEL", "projectLink": "https://t.me/citrus_cdt/3483", "award": "1 место в номинации DUO" },
+        { "id": 21, "year": 2026, "event": "MAD PARTY", "eventLink": "https://t.me/MADfest10", "project": "DAYOUNG & JAY PARK — FLIRTY", "projectLink": "https://t.me/citrus_cdt/3580", "award": "2 место в номинации DUO" },
+        { "id": 221, "year": 2026, "event": "KC FEST", "eventLink": "https://t.me/kcfest", "project": "ATEEZ — ARRIBA", "projectLink": "https://t.me/citrus_cdt/3648", "award": "1 место в номинации BOYS GROUP" }
+      ]
+    }
+  },
+  "/requests": {
+    "post": {
+      "status": 201,
+      "body": { "message": "Заявка успешно отправлена" }
+    }
+  }
+}
